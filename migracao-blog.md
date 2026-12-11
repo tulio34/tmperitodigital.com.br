@@ -1,0 +1,21 @@
+# Inventário inicial de migração
+
+Não alterar DNS até exportar e validar integralmente artigos, imagens, metadados, URLs, categorias e datas. A lista abaixo cobre somente os artigos visíveis na home; não representa acervo completo.
+
+- Perícia digital em contratos: https://blog.tmperitodigital.com.br/post/pericia-em-contrato-digital — manter caminho /post/pericia-em-contrato-digital; conteúdo integral pendente de exportação.
+- Inteligência artificial generativa e perícia digital: https://blog.tmperitodigital.com.br/post/inteligencia-artificial-generativa-desafios-pericia-digital — manter caminho /post/inteligencia-artificial-generativa-desafios-pericia-digital; conteúdo integral pendente de exportação.
+- Vale a pena contratar perícia digital?: https://blog.tmperitodigital.com.br/post/vale-a-pena-contratar-pericia-digital-4-pontos-chave — manter caminho /post/vale-a-pena-contratar-pericia-digital-4-pontos-chave; conteúdo integral pendente de exportação.
+- Perícia em dispositivos IoT: https://blog.tmperitodigital.com.br/post/pericia-em-dispositivos-iot-riscos-e-cuidados-essenciais — manter caminho /post/pericia-em-dispositivos-iot-riscos-e-cuidados-essenciais; conteúdo integral pendente de exportação.
+- Perícia digital em processos trabalhistas: https://blog.tmperitodigital.com.br/post/pericia-digital-processos-trabalhistas-rh — manter caminho /post/pericia-digital-processos-trabalhistas-rh; conteúdo integral pendente de exportação.
+- Manipulação de imagens digitais em exames: https://blog.tmperitodigital.com.br/post/como-identificar-manipulacao-de-imagens-digitais-em-exames — manter caminho /post/como-identificar-manipulacao-de-imagens-digitais-em-exames; conteúdo integral pendente de exportação.
+- Desafios técnicos da perícia em áudio e vídeo: https://blog.tmperitodigital.com.br/post/desafios-tecnicos-pericia-audio-video-2026 — manter caminho /post/desafios-tecnicos-pericia-audio-video-2026; conteúdo integral pendente de exportação.
+- Perícia independente no processo digital: https://blog.tmperitodigital.com.br/post/5-situacoes-pericia-independente-processo-digital — manter caminho /post/5-situacoes-pericia-independente-processo-digital; conteúdo integral pendente de exportação.
+- Contrato bancário digital em empréstimos: https://blog.tmperitodigital.com.br/post/validade-juridica-contrato-bancario-digital-emprestimo — manter caminho /post/validade-juridica-contrato-bancario-digital-emprestimo; conteúdo integral pendente de exportação.
+- Contrato bancário digital previdenciário: https://blog.tmperitodigital.com.br/post/contrato-bancario-digital-previdenciario-validez-prova — manter caminho /post/contrato-bancario-digital-previdenciario-validez-prova; conteúdo integral pendente de exportação.
+- Como escolher um perito digital: https://blog.tmperitodigital.com.br/post/escolher-perito-digital-empresas — manter caminho /post/escolher-perito-digital-empresas; conteúdo integral pendente de exportação.
+- Coleta forense de dados em nuvem: https://blog.tmperitodigital.com.br/post/coleta-forense-dados-nuvem-2026 — manter caminho /post/coleta-forense-dados-nuvem-2026; conteúdo integral pendente de exportação.
+- Perito assistente em informática judicial: https://blog.tmperitodigital.com.br/post/perito-assistente-informatica-judicial-funcoes-aplicacoes — manter caminho /post/perito-assistente-informatica-judicial-funcoes-aplicacoes; conteúdo integral pendente de exportação.
+- Falhas e questionamentos de prova digital: https://blog.tmperitodigital.com.br/post/como-invalidar-prova-digital-procedimentos-erros-comuns — manter caminho /post/como-invalidar-prova-digital-procedimentos-erros-comuns; conteúdo integral pendente de exportação.
+- Assistente técnico em perícia digital: https://blog.tmperitodigital.com.br/post/assistente-tecnico-pericia-digital-funcao-impacto-juridico — manter caminho /post/assistente-tecnico-pericia-digital-funcao-impacto-juridico; conteúdo integral pendente de exportação.
+
+Prévia: /blog-previa.html (noindex, sem inclusão no sitemap). Antes do corte: backup integral, teste de URLs e redirecionamentos, HTTPS, canonical e sitemap; verificar configuração de hospedagem comercial compatível com termos do provedor.
